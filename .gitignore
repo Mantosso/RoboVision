@@ -1,0 +1,17 @@
+# pycharm
+.idea/
+
+# virtual env
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# models
+runs_yolo
+models
+
+# datasets
+DS
+DS_clean
